@@ -1,7 +1,7 @@
 * Splash screen
 * Main menu
-* Settings
 * Rules
+* Settings
 * In-game
     * Set up
     * Board

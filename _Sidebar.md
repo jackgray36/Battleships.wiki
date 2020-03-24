@@ -8,4 +8,4 @@
 
 [Gameplay](https://github.com/jackgray36/Battleships/wiki/Gameplay)
 
-[Assets]()
+[Assets](https://github.com/jackgray36/Battleships/wiki/Assets)

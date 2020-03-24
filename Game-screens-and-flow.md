@@ -1,3 +1,6 @@
+# Game Screens and Flow
+Hierarchy of the screens and how they lead to each other
+
 * Splash screen
 * Main menu
 * Rules
@@ -15,4 +18,4 @@
             * Your ship has sunk
             * You sunk the opponents ship
         * Game over
-* Winner/Loser
+    * Winner/Loser

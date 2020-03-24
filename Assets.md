@@ -1,5 +1,6 @@
 # Assets 
 | Asset_Name |
+|------------|
 | Very           |
 | Very           |
 | Nice           |

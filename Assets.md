@@ -1,6 +1,6 @@
 # Assets 
-| Asset_Name |
-|------------|
+| Asset Name |Asset Type| Asset Description |
+|------------|----------|-------------------|
 | Very           |
 | Very           |
 | Nice           |

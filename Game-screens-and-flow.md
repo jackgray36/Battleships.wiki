@@ -2,7 +2,7 @@ x
 
 * Splash screen
 * Main menu
-* Options
+* Settings
 * Rules
 * In-game
     * Set up

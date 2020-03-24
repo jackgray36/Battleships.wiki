@@ -1,3 +1,5 @@
+# User Interface
+
 This is a general description of each screen mentioned in the [Game Screens and Flow](https://github.com/jackgray36/Battleships/wiki/Game-screens-and-flow) section.
 
 ### Splash screen

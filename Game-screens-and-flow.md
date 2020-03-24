@@ -1,5 +1,5 @@
 # Game Screens and Flow
-Hierarchy of the screens and how they lead to each other
+Hierarchy of the screens and how they lead to each other.  See the [User Interface](https://github.com/jackgray36/Battleships/wiki/User-Interface) section for more information on each screen.
 
 * Splash screen
 * Main menu

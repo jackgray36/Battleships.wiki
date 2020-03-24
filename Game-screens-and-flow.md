@@ -1,5 +1,3 @@
-x
-
 * Splash screen
 * Main menu
 * Settings
@@ -17,8 +15,4 @@ x
             * Oh no your ship has sunk
             * Woot woot you sunk the opponents ship
         * Game over
-    * ???
-* High score (relevant?)
 * Winner/Loser
-* Closing Credits (relevant? its a mobile game)
-

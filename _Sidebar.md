@@ -1,6 +1,6 @@
 [Team and Title Details](https://github.com/jackgray36/Battleships/wiki)
 
-[Overview of the Gameplay](https://github.com/jackgray36/Battleships/wiki/Overview)
+[Overview](https://github.com/jackgray36/Battleships/wiki/Overview)
 
 [Game Screens and Flow](https://github.com/jackgray36/Battleships/wiki/Game-screens-and-flow)
 

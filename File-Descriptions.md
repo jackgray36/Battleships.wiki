@@ -30,4 +30,15 @@
 |libpng13.dll| Data link library | Application Extension|
 |libtiff-3.dll| Data link library | Application Extension|
 |libvorbis-0.dll| Data link library | Application Extension|
-
+|mikmod.dll| Data link library | Application Extension|
+|ogg.dll| Data link library | Application Extension|
+|SDL.dll| Data link library | Application Extension|
+|SDL_gfx.dll| Data link library | Application Extension|
+|SDL_image.dll| Data link library | Application Extension|
+|SDL_mixer.dll| Data link library | Application Extension|
+|SDL_net.dll| Data link library | Application Extension|
+|SDL_ttf.dll| Data link library | Application Extension|
+|SGSDK.dll| Data link library | Application Extension|
+|smpeg.dll| Data link library | Application Extension|
+|SwinGame.dll| Data link library | Application Extension|
+|zlib1.dll| Data link library | Application Extension|

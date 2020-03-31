@@ -13,4 +13,21 @@
 |out.log|Compilation output|Text Document|
 |README.md|How to build the program|MD File|
 |run.sh|Shell script that runs the file|Shell Script|
+## Bin Folder
+|File Name|File Description|File Type| 
+|----|----|----|
+|Debug|File Folder| File Folder|
+## Bin Folder
+|File Name|File Description|File Type| 
+|----|----|----|
+|Resources|File Folder| File Folder|
+|battleships.exe|executable created by the build script|Application|
+|battleships.pdb|Debug database that allows the developer insight into bugs in the program| Program Debug Database|
+|jpeg.dll| Data link library tied to Jpegs | Application Extension|
+|libfreetype-6.dll| Data link library | Application Extension|
+|libogg-0.dll| Data link library | Application Extension|
+|libpng12-0.dll| Data link library | Application Extension|
+|libpng13.dll| Data link library | Application Extension|
+|libtiff-3.dll| Data link library | Application Extension|
+|libvorbis-0.dll| Data link library | Application Extension|
 

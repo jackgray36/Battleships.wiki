@@ -42,3 +42,28 @@
 |smpeg.dll| Data link library | Application Extension|
 |SwinGame.dll| Data link library | Application Extension|
 |zlib1.dll| Data link library | Application Extension|
+## Resources Folder
+|File Name|File Description|File Type| 
+|----|----|----|
+|highscores.txt|displays high scores|Text Document|
+|SwinGame.icns|SwinGame icon image for mac computers|ICNS file|
+|SwinGame.ico|SwinGame icon image for windows computers|icon|
+## animations Folder
+|File Name|File Description|File Type| 
+|----|----|----|
+|splash.txt|Contains splash and explosion animation|Text Document|
+|startup.txt|Contains splash and explosion animation|Text Document|
+## bundles Folder
+|File Name|File Description|File Type| 
+|----|----|----|
+|FileDialog.txt|File loader|Text Document|
+|splash.txt|resourced used by the splash screen|Text Document|
+## fonts Folder
+|File Name|File Description|File Type| 
+|----|----|----|
+|FileDialog.txt|File loader|Text Document|
+|arial.ttf|font file|TrueType font file|
+|cour.ttf|font file|TrueType font file|
+|ffaccess.ttf|font file|TrueType font file|
+|maven_pro_regular.ttf|font file|TrueType font file|
+

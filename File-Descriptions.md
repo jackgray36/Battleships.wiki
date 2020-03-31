@@ -1,10 +1,7 @@
 Current File Tree 
 bin 
-|
 -- Debug 
-   |
    -- Resources
-      |
       -- Animations
       -- Bundles
       -- Fonts
@@ -12,13 +9,11 @@ bin
       -- Panels
       -- Sounds
 lib
-|
 -- Godly
 -- Mac
 -- Sdl13
 -- Win
 Resources
-|
 -- Animations
 -- Bundles
 -- Fonts
@@ -26,6 +21,5 @@ Resources
 -- Panels
 -- Sounds
 Src
-|
 -- Model
 Tmp

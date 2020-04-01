@@ -17,7 +17,7 @@
 |File Name|File Description|File Type| 
 |----|----|----|
 |Debug|File Folder| File Folder|
-## Bin Folder
+## Debug Folder
 |File Name|File Description|File Type| 
 |----|----|----|
 |Resources|File Folder| File Folder|

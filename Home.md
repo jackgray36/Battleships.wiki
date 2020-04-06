@@ -14,4 +14,8 @@ Welcome to the *Battleships* wiki!
 
 [Gameplay](https://github.com/jackgray36/Battleships/wiki/Gameplay)
 
-[Assets](https://github.com/jackgray36/Battleships/wiki/Assets)
+[Assets](https://github.com/jackgray36/Battleships/wiki/File-Descriptions)
+
+[Functional Issues](https://github.com/jackgray36/Battleships/wiki/Functional-Issues)
+
+[Extension Ideas](https://github.com/jackgray36/Battleships/wiki/Extention-Ideas)

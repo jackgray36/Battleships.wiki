@@ -12,4 +12,4 @@
 
 [Functional Issues](https://github.com/jackgray36/Battleships/wiki/Functional-Issues)
 
-[Extension Ideas](https://github.com/jackgray36/Battleships/wiki/Exstention-Ideas)
+[Extension Ideas](https://github.com/jackgray36/Battleships/wiki/Extension-Ideas)

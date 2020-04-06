@@ -1,4 +1,4 @@
-[Team and Title Details](https://github.com/jackgray36/Battleships/wiki/Battleship-Super)
+[Team and Title Details](https://github.com/jackgray36/Battleships/wiki/Home)
 
 [Overview](https://github.com/jackgray36/Battleships/wiki/Overview)
 

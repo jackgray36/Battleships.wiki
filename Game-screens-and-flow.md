@@ -3,10 +3,9 @@ Hierarchy of the screens and how they lead to each other.  See the [User Interfa
 
 * Splash screen
 * Main menu
-* Rules
 * Settings
 * In-game
-    * Set up
+    * Deployment
     * Board
         * View of where you have struck on opponent's board
         * View of your own board
@@ -16,6 +15,7 @@ Hierarchy of the screens and how they lead to each other.  See the [User Interfa
             * Your ship was struck
             * You struck the opponent's ship
             * Your ship has sunk
-            * You sunk the opponents ship
+            * You sunk the opponent's ship
         * Game over
     * Winner/Loser
+    * Highscores

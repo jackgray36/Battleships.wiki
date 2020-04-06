@@ -1,5 +1,5 @@
 ## List of things which work as intended
-* Players take turns marking coordinates on their grid when hitting a ship they are rewarded with an additional turn.
+* Players take turns marking coordinates on their grid. When hitting a ship they are rewarded with an additional turn.
 * Scores are saved and loaded correctly
 * The game correctly reports which ship has been destroyed
 * Menus all work as intended (excluding the issue with AI difficulty mentioned below)

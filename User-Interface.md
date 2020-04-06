@@ -3,35 +3,48 @@
 This is a general description of each screen mentioned in the [Game Screens and Flow](https://github.com/jackgray36/Battleships/wiki/Game-screens-and-flow) section.
 
 ### Splash screen
-Simple image that loads upon the app being opened.  The user can tap the screen to skip through it, or it will continue to the main menu after 3 seconds.
+Simple image that loads upon the game being opened. Followed by a loading screen as the game loads the required resources.
 
 ### Main menu
-Gives 3 options:
-#### Start new game
-* Start a new game with another random player who is also looking for an opponent.
-* Start a new game with a friend (someone you've already played with, or you can invite friends via social media)
+Gives 4 options:
+#### Play
+* Allows you to start a new game with an AI of the difficulty selected in settings.
 
-#### Rules
-Leads to a screen where you can read the rules of battleship
+#### Setup
+* Allows you to choose between easy, medium, and hard AI settings.
 
-#### Settings
-* Colour scheme (eg.  lightmode/darkmode)
-* Music & Sound FX (eg.  turn the volume up/down, on/off)
+#### Scores
+* Allows you to view the highscore leaderboard.
+
+#### Quit
+* Allows you to exit the game.
 
 ### In-game
-#### Set up
-Displays information like wins/losses stats, countdown to the start of the game
-#### Board
-* You can look at your own board and set up where to place each battleship at the beginning of the game.
-* When it is your turn, you look at your version of the other players board (ie. you can't see their ships, but you can see where you have struck already)
-* When it is the opponent's turn, you see your own board and where they have struck.
-#### Pop ups
-There are some events that will display a pop-up with information.  These include:
-* Asking if you want to confirm a move (yes/no)
-* Notifying you if you have struck the opponent's ship, or if they have struck one of yours
-* Notifying you if you have sunk the opponent's ship, or if they have sunk one of yours
-* Game over when the game is complete, or the other player has left the game/forfeit
-#### Winner/Loser
-Displays who won the game and asks if the players want to rematch (yes/no)
+#### Deployment (setup phase)
+* Here is where the player gets to set up their board by placing all their ships.
+* All of the ships the player can place (as well as which is selected) and how much space they take up is shown on the left of the screen.
+* The player can use the arrow buttons above (or the arrow keys) to chose the orientation for the ships they place.
+* The player can use the randomiser button (or the R key) to randomise the placement of their ships.
+* The player can place their selected ship by clicking on the board.
+* After the player has placed all their ships, a play button appears that they can click on to start the game.
 
-After that point, it would return to the Main Menu.
+#### Discovery (main phase)
+* Here the player can see a representation of their board, showing where the enemy has shot at, down in the bottom left, and a board showing where they have attacked the enemy on the right.
+* Over to the left is a record of how many shots the player has taken, and how many of those were hits and misses.
+* Below the main board is where the information pop-ups appear (described below).
+
+#### Pop-ups
+There are some events that will display a pop-up with information.  These include:
+* Notifying you if you or the enemy have missed.
+* Notifying you if you or the enemy have struck the opponent's ship.
+* Notifying you which ship has been destroyed after anyone destroys a ship.
+There is an additional popup that covers the main board. this occurs at the end of the game and informs the player whether they have won or lost.
+
+#### In-game menu
+When the escape key is pressed during the discovery or deployment phases, it brings up a menu with the following options:
+* Resume: Allows the game to continue.
+* Surrender: Ends the current game and returns to the main menu.
+* Quit: Quits the program.
+
+#### Game end
+After the game ends, it transitions to the highscores screen, asking for the player to input their name if they scored a highscore, and then back to the main menu.

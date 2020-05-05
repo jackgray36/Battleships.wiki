@@ -77,32 +77,34 @@ All files in this folder are sound assets for the game
 ## src
 |File Name|File Description|File Type| 
 |----|----|----|
-|DeploymentController.vb|Handles user input for the deployment phase|Visual Basic Source File|
-|DiscoveryController.vb|Handles input during the discovery phase|Visual Basic Source File|
-|EndingGameController.vb|The EndingGameController is responsible for managing the interactions at the end of game|Visual Basic Source File|
-|GameController.vb|The GameController is responsible for controlling the game and display state of game|Visual Basic Source File|
-|GameLogic.vb|Opens the game and controls the game loop|Visual Basic Source File|
-|GameResources.vb|Loads game resources|Visual Basic Source File|
-|GameState.vb|The GameStates represent the state of the Battleships game play.|Visual Basic Source File|
-|HighScoreController.vb|Controls displaying and updating high scores|Visual Basic Source File|
-|MenuController.vb|Controls input at menu|Visual Basic Source File|
-|UtilityFunctions.vb| This includes a number of utility methods for drawing and interacting with the mouse|Visual Basic Source File|
+|DeploymentController.cs|Handles user input for the deployment phase|C# Source File|
+|DiscoveryController.cs|Handles input during the discovery phase|C# Source File|
+|EndingGameController.cs|The EndingGameController is responsible for managing the interactions at the end of game|C# Source File|
+|GameController.cs|The GameController is responsible for controlling the game and display state of game|C# Source File|
+|GameLogic.cs|Opens the game and controls the game loop|C# Source File|
+|GameResources.cs|Loads game resources|C# Source File|
+|GameState.cs|The GameStates represent the state of the Battleships game play.|C# Source File|
+|HighScoreController.cs|Controls displaying and updating high scores|C# Source File|
+|MenuController.cs|Controls input at menu|C# Source File|
+|UtilityFunctions.cs| This includes a number of utility methods for drawing and interacting with the mouse|C# Source File|
 ## Model
 |File Name|File Description|File Type| 
 |----|----|----|
-|AIHardPlayer.vb|Controls a Hard AI|Visual Basic Source File|
-|AIMediumPlayer.vb|Controls a Medium AI|Visual Basic Source File|
-|AIOption.vb|Controls the option for AI choice|Visual Basic Source File|
-|AIPlayer.vb|Controls a default AI|Visual Basic Source File|
-|AttackResult.vb|Controls the attack result of a player or enemy|Visual Basic Source File|
-|BattleShipsGame.vb|Controls a major function of the game loop|Visual Basic Source File|
-|Direction.vb|Direction the ship can be orientated|Visual Basic Source File|
-|ISeaGrid.vb|Allows both players to see enemies grids|Visual Basic Source File|
-|Player.vb|Player can attack and check if ships are destroyed|Visual Basic Source File|
-|ResultOfAttack.vb|Player hit, player missed etc|Visual Basic Source File|
-|SeaGrid.vb|Placement of ships on the grid and creation|Visual Basic Source File|
-|SeaGridAdapater.vb|Changes from ship view to sea tile view|Visual Basic Source File|
-|Ship.vb|Details about the ship itself|Visual Basic Source File|
-|ShipName.vb|Ship type|Visual Basic Source File|
-|Tile.vb|Tile knows its location on the grid|Visual Basic Source File|
-|TileView|Tile function (is there a ship on it, or is it water)|Visual Basic Source File|
+|AIHardPlayer.cs|Controls a Hard AI|C# Source File|
+|AIMediumPlayer.cs|Controls a Medium AI|C# Source File|
+|AIEasyPlayer.cs|Controls an Easy AI|C# Source File|
+|AIOption.cs|Controls the option for AI choice|C# Source File|
+|AIPlayer.cs|Controls a default AI|C# Source File|
+|AttackResult.cs|Controls the attack result of a player or enemy|C# Source File|
+|BattleShipsGame.cs|Controls a major function of the game loop|C# Source File|
+|Direction.cs|Direction the ship can be orientated|C# Source File|
+|ISeaGrid.cs|Allows both players to see enemies grids|C# Source File|
+|Player.cs|Player can attack and check if ships are destroyed|C# Source File|
+|ResultOfAttack.cs|Player hit, player missed etc|C# Source File|
+|SeaGrid.cs|Placement of ships on the grid and creation|C# Source File|
+|SeaGridAdapater.cs|Changes from ship view to sea tile view|C# Source File|
+|Ship.cs|Details about the ship itself|C# Source File|
+|ShipName.cs|Ship type|C# Source File|
+|Tile.cs|Tile knows its location on the grid|C# Source File|
+|TileView.cs|Tile function (is there a ship on it, or is it water)|C# Source File|
+|Theme.cs|Specifies an enumeration for the themes|C# Source File|

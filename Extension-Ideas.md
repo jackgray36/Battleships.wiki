@@ -1,7 +1,12 @@
 ## Extension Ideas
-Below is a list of potential extension ideas to be implemented within our battleships game:
-* Adjustable audio volume
-* Inclusion of the Salvo gameplay variation (see [here](https://en.wikipedia.org/wiki/Battleship_(game)#Variations))
-* Addition of a rules and/or controls screen to aid players in understanding how the game works.
-* Different 'themes' or designs (for example, a retro art style)
-* Add multiplayer functionality (between different computers)
+Below is a list of potential extension ideas we have implemented within our Battleships game:
+
+* Cleaner looking High Scores page.
+* Modified Game Over & Win screens 
+* Addition of a Rules screen
+* Addition of a Controls screen
+* Adjustable audio volume (Master, Sound Effects, Music)
+* Different 'themes'
+    * Rainbow theme
+    * Use the T key in-game to cycle through themes
+

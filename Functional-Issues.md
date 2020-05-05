@@ -11,3 +11,13 @@
 * The game presents three options for AI difficulty (easy, medium, and hard), however, the code doesn't yet fully support this. All selections will generate a hard AI player.
 * Incorrect coordinates are reported when triggering an error for placing a ship on an occupied space
 * Highscore name entry field isn't wide enough to display all three letters at once
+
+## Functional Issues (at the end of Week 8)
+All bugfixes we have found over the course of the project have been fixed.  All of the following bugs have been resolved:
+* Improve conditional checks
+* Grid offset issue
+* Placement error warning
+* Allow opponent to be regular or medium difficulty again
+* Improvements to UtilityFunctions.cs
+* Highscore text entry
+* Can't switch between horizontal and vertical ship placement more than once
